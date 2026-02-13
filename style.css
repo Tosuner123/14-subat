@@ -162,7 +162,7 @@ body {
 
 /* Ortadaki Yuvarlak Nokta (Kalp veya Daire) */
 .timeline-row::after {
-    content: '❤️'; /* Kalp emojisi koyduk, istersen boş bırakıp daire yapabilirsin */
+    content: ''; /* Kalp emojisi koyduk, istersen boş bırakıp daire yapabilirsin */
     position: absolute;
     left: 50%;
     top: 50%;
@@ -594,5 +594,6 @@ body {
         width: 90%;
     }
 }
+
 
 
