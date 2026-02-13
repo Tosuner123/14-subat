@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burak  ~ Ela | 14 Şubat</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/icon.jpg">
+</head>
+<body>
+
+    <div id="overlay">
+        <div class="overlay-content">
+        <h1> Burak ~ Ela</h1>
+            <p>Sürprize Hazır mısın?</p>
+            <button id="startButton">Giriş Yap</button>
+        </div>
+    </div>
+
+    <audio id="introAudio">
+        <source src="assets/intro.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="music-player-container">
+        
+        <div id="musicPlayer" class="player-box hidden">
+            
+            <div class="player-header">
+                <div class="current-info">
+                    <img id="currentCover" src="assets/cover1.jpg" alt="Kapak">
+                    <div class="text-info">
+                        <span id="currentTitle">Şarkı Seçiliyor...</span>
+                        <span id="currentArtist">Burak & Ela</span>
+                    </div>
+                </div>
+                <button id="closePlayerBtn">✖</button>
+            </div>
+
+            
+
+            <div class="controls">
+                <button id="prevBtn" class="ctrl-btn">⏮</button>
+                <button id="playPauseBtn" class="ctrl-btn play">▶</button>
+                <button id="nextBtn" class="ctrl-btn">⏭</button>
+            </div>
+            <div class="progress-container">
+        <span id="currentTime">0:00</span>
+        <input type="range" id="progressBar" value="0" min="0" step="1">
+        <span id="duration">0:00</span>
+    </div>
+
+<div class="controls">
+    </div>
+
+            <ul class="playlist" id="playlist">
+                </ul>
+        </div>
+
+        <button id="openPlayerBtn" class="floating-btn">
+            🎵 
+        </button>
+
+        <audio id="mainAudio"></audio>
+    </div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Burak - Ela</h1>
+            <p>Mesafeler Sevgimize Engel Değil...</p>
+            <div class="date">14.02.2026</div>
+        </div>
+    </header>
+
+    <section class="counter-section">
+        <h2>Seninle Geçen Zaman</h2>
+        <div id="counter" class="counter-box">
+            Hesaplanıyor...
+        </div>
+        <p class="counter-note">Ve her saniyesi ömre bedel... ❤️</p>
+    </section>
+
+    <section class="timeline-section">
+        <h2>Bizim Hikayemiz</h2>
+        <div class="timeline">
+            
+            <div class="timeline-row">
+                <div class="col-text left-content">
+                    <div class="content">
+                        <h3>İlk Tanışma</h3>
+                        <p>Seninle ilk konuştuğumuz o gün, hayatımın değişeceğini bilmiyordum...</p>
+                        <span class="date">28.08.2024</span>
+                    </div>
+                </div>
+                <div class="col-image right-image rsm">
+                    <img src="assets/BE.jpeg" alt="İlk Tanışma">
+                </div>
+            </div>
+
+            <div class="timeline-row reverse"> <div class="col-image left-image">
+        <video controls autoplay muted loop playsinline>
+            <source src="assets/video.mp4" type="video/mp4">
+            Tarayıcın videoyu desteklemiyor.
+        </video>
+    </div>
+
+    <div class="col-text right-content">
+        <div class="content">
+            <h3>İlk Buluşma</h3>
+            <p>Gözlerine ilk baktığım an zaman durdu sanki.</p>
+            <span class="date">30.01.2026</span>
+        </div>
+    </div>
+</div>
+
+            <div class="timeline-row">
+                <div class="col-text left-content">
+                    <div class="content">
+                        <h3>Gelecek Hayallerimiz</h3>
+                        <p>Birlikte yaşadığmız sorunlar o gelecek güzel günler ile son bulacak Elam.</p>
+                        <span class="date">Sonsuza Dek</span>
+                    </div>
+                </div>
+                <div class="col-image right-image">
+                    <img src="assets/BE-6.jpeg" alt="Gelecek">
+                </div>
+            </div>
+            <div class="timeline-row reverse"> <div class="col-image left-image">
+       <img src="assets/BE-7.jpeg" alt="İlk Tanışma">
+    </div>
+
+    <div class="col-text right-content">
+        <div class="content">
+            <h3>Günler , Aylar, Yıllar</h3>
+            <p>Senle geçen her an yeniden bir yaşam.</p>
+          
+        </div>
+    </div>
+</div>
+
+            
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Seni Çok Seviyorum ❤️</p>
+        
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
